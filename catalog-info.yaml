@@ -19,6 +19,8 @@ spec:
   groupId: io.github.contractfirstkafka.workshop
   eventCatalog:
     enabled: true
+    image: registry-quay-quay.apps.cluster-vnwx4.dyn.redhatworkshops.io/openshift_workshop-logistics-catalog/eventcatalog@sha256:7046229a8255dc679694093234920b3fb6cd5fe26a8a120c4ae9d5290d0f3711
+    inputDigest: 2182b631d48515699e4fc9d94d59b1f8af704bb46029ede5f4a8ec9f7ea822cf
   environments:
     order:
       - dev
@@ -27,8 +29,8 @@ spec:
     build: dev
     definitions:
       dev:
-        namespaceSuffix: "-dev"
+        namespaceSuffix: -dev
       test:
-        namespaceSuffix: "-test"
+        namespaceSuffix: -test
       prod:
         namespaceSuffix: ""
