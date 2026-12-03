@@ -1,0 +1,5 @@
+systemName: freight-tracking
+groupId: io.github.contractfirstkafka.workshop.freighttracking
+repository:
+  cloneUrl: https://github.com/contract-first-kafka/freight-tracking-system.git
+  revision: main
